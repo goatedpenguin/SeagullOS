@@ -24,3 +24,7 @@
 -Wnull-dereference
 -Wdouble-promotion
 -Wimplicit-fallthrough
+
+-Wno-unused-function
+-Wno-unused-parameter
+-Wno-unused-variable
